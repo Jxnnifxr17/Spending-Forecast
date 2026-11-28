@@ -56,11 +56,8 @@ sale_share is a proxy: the dataset has no discount column, so a line counts as a
 UCI Online Retail II, a UK online gift-ware retailer, Dec 2009 – Dec 2011 (~1.07M rows). The CSV is not included in this repo; download it and set DATA_PATH in the first cell.  
 
 ## Limitations
-Only ~23 full months of history: the forecast leans on last year's December and cannot be validated against a prior December.
-The sale-hunter score is a price-based proxy, not true promotion data.
-Many customers are likely resellers or businesses, not individual shoppers, so "spender type" describes buying behavior rather than demographics.
-Segments are fit on the full period, then reused for per-segment forecasts, so segment forecasts are descriptive. They cover customers with an ID only (13% of spend has no Customer ID).
-Repo layout
-├── spend_forecast_spender_type.ipynb   # main notebook
-├── spend_forecast_spender_type.py      # same code as a script
-├── REPORT.md                           # findings write-up
+- Only ~23 full months of history: the forecast leans on last year's December and cannot be validated against a prior December.
+- The sale-hunter score is a price-based proxy, not true promotion data.
+- Many customers are likely resellers or businesses, not individual shoppers, so "spender type" describes buying behavior rather than demographics.
+- Segments are fit on the full period, then reused for per-segment forecasts, so segment forecasts are descriptive. They cover customers with an ID only (13% of spend has no Customer ID).
+
